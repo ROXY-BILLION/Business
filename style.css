@@ -1,0 +1,282 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+}
+#intro{
+    display: flex;
+    position: fixed;
+    z-index: 2000;
+    justify-content: center;
+    width: 100%;
+    gap: 25rem;
+    height: 30px;
+    background: rgb(32, 27, 27);
+}
+#intro i{
+    color: white;
+}
+#intro .socials,.socials1{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+.location, .tel ,.mail{
+   display: flex;
+   gap: 20px;
+   color: white;
+   font-size: 20px;
+}
+.divider{
+    width: 2px;
+    background: white;
+    align-self: stretch;
+}
+header{
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    height: 90px;
+    border-bottom: 4px solid blue;
+    border-top: 4px solid blue;
+}
+header nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav ul li{
+   list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    padding: 10px;
+}
+nav ul li a:hover{
+    background: linear-gradient(rgb(17, 108, 160),rgb(19, 97, 199),rgb(15, 151, 182));
+    border: 3px solid white;
+    color: white;
+}
+.mirror{
+    margin-right: 50px;
+}
+.logo{
+    font-size: 3rem;
+    font-weight: bolder;
+    margin-left: 60px;
+}
+.body1{
+    background: linear-gradient(rgb(17, 108, 160),rgb(19, 97, 199),rgb(15, 151, 182));
+}
+.image{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.image img{
+    margin-top: 120px;
+    height: 280px;
+}
+.text{
+    text-align: center;
+    margin-top: 150px;
+    margin-left: 50px;
+}
+.text h2{
+    color: white;
+    font-size: 60px;
+}
+.text p{
+    font-size: 30px;
+}
+.text button{
+    padding: 10px;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
+.text button:hover{
+    color: white;
+    background: blue;
+    border: 5px solid white;
+}
+.age{
+    text-align: center;
+    background: rgb(11, 8, 8);
+    color: white;
+}
+.body2{
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    margin-top: 50px;
+}
+.box1{
+    position: relative;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+    width: 1200px;
+    height: 200px;
+}
+.box1 i{
+    position: absolute;
+    top: -20px;
+    padding: 20px;
+    right: 120px;
+}
+.box1 .fa-globe{
+    border-radius: 50%;
+    color: white;
+    font-size: 25px;
+    background: linear-gradient(rgb(54, 54, 136),rgb(28, 28, 137));
+}
+.box1 .fa-gear{
+    border-radius: 50%;
+    color: white;
+    font-size: 25px;
+    background: linear-gradient(rgb(24, 133, 173),rgb(28, 128, 137));
+}
+.box1 .fa-laptop{
+    border-radius: 50%;
+    color: white;
+    font-size: 25px;
+    background: linear-gradient(rgba(63, 70, 72, 0.594),rgb(56, 46, 46));
+}
+.box1 .fa-heart{
+    border-radius: 50%;
+    color: white;
+    font-size: 25px;
+    background: linear-gradient(rgb(70, 23, 23),rgb(98, 51, 51));
+}
+.box1 h2{
+    margin-top: 90px;
+}
+/* MENU BUTTON FIX */
+.menu-btn {
+    display: none; /* keeps it hidden on desktop */
+    font-size: 28px;
+    cursor: pointer;
+    color: white; /* make the bars visible */
+    background: linear-gradient(rgb(31, 82, 149), rgb(14, 140, 144));
+    padding: 10px 14px;
+    border-radius: 8px;
+    z-index: 3000; /* above header */
+}
+
+.menu-btn i {
+    color: white; /* make the icon visible */
+}
+@media (max-width: 1024px) {
+
+     /* FIXED #intro SECTION FOR SMALL SCREENS */
+    #intro {
+        flex-direction: column;        /* stack elements vertically */
+        justify-content: center;
+        align-items: center;
+        gap: 10px;                     /* smaller gap */
+        height: auto;                  /* allow height to grow */
+        padding: 10px 20px;            /* some spacing from edges */
+        text-align: center;
+    }
+
+    #intro .socials1, 
+    #intro .socials {
+        justify-content: center;       /* center all items */
+        flex-wrap: wrap;               /* allow icons and text to wrap */
+        gap: 10px;                     /* tighter gap */
+    }
+
+    #intro .location, 
+    .tel, 
+    .mail,
+    .facebook, 
+    .twitter, 
+    .pininterest, 
+    .linkeldin, 
+    .instagram, 
+    .wifi {
+        font-size: 14px;               /* smaller text on mobile */
+        gap: 5px;                       /* smaller gap between icon and text */
+    }
+
+    .divider {
+        display: none;                 /* hide dividers on mobile */
+    }
+
+    .menu-btn {
+        display: block; /* show menu button on smaller screens */
+    }
+
+    nav {
+        display: none; /* hide menu initially */
+        position: absolute;
+        top: 90px;
+        right: 0;
+        width: 100%;
+        background: white;
+        border-top: 4px solid blue;
+        z-index: 2000;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    nav.active {
+        display: block; /* JS toggle will show/hide */
+    }
+
+    /* Optional: adjust your boxes for smaller screen */
+    .body2 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .box1 {
+        width: 90%;
+        margin-bottom: 40px;
+    }
+
+    .box1 i {
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .image {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image img {
+        width: 90%;
+        height: auto;
+        margin-top: 20px;
+        margin-right: 0;
+    }
+
+    .text {
+        margin-left: 0;
+        margin-top: 180px;
+        padding: 10px;
+    }
+
+    .text h2 {
+        font-size: 40px;
+    }
+
+    .text p {
+        font-size: 20px;
+    }
+    header {
+        margin-top: 60px;  /* height of intro bar on mobile */
+    }
+
+}
